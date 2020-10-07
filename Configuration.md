@@ -24,36 +24,37 @@ This can also be used for payment modules too. Any settings in the `env.yaml` fi
 ### Configuration
 Property | Description
 --- | ---
-cartTitle | Test1
-cartDescription | Test1
-cartLogo | Test1
-baseUrl | Test1
-emailHost | Test1
-emailPort | Test1
-emailSecure | Test1
-emailUser | Test1
-emailPassword | Test1
-emailAddress | Test1
-productsPerRow | Test1
-productsPerPage | Test1
-footerHtml | Test1
-googleAnalytics | Test1
-injectJs | Test1
-customCss | Test1
-currencySymbol | Test1
-currencyISO | Test1
-paymentGateway | Test1
-databaseConnectionString | Test1
-theme | Test1
-trackStock | Test1
-orderHook | Test1
-availableLanguages | Test1
-defaultLocale | Test1
-maxQuantity | Test1
-twitterHandle | Test1
-facebookAppId | Test1
-productOrderBy | Test1
-productOrderBy | Test1
-productOrderBy | Test1
-productOrderBy | Test1
+cartTitle | This element is critical for search engine optimisation. Cart title is also displayed if your logo is hidden.
+cartDescription | This description shows when your website is listed in search engine results.
+cartLogo | URL to the logo for your cart
+baseUrl | This URL is used in sitemaps and when your customer returns from completing their payment etc.
+emailHost | The host address of your email provider
+emailPort | The post of your email provider
+emailSecure | The secure true/false indicator
+emailUser | The email user. Normally the email address.
+emailPassword | The password of your email provider
+emailAddress | This is used as the `from` email when sending receipts to your customers.
+productsPerRow | The number of products to be displayed across the page.
+productsPerPage | The number of products to be displayed on each page.
+footerHtml | Any HTML you want to be displayed in the footer of each page
+googleAnalytics | Your Google Analytics code. Also include the `<script>` tags - [More info](https://support.google.com/analytics/answer/1032385?hl=en)
+injectJs | Javascript code you want to inject onto pages. You may use this for Chatbots etc.
+customCss | Custom CSS which will override the base CSS
+currencySymbol | Set this to your currency symbol. Eg: $, £, €
+currencyISO | Set this to your currency ISO code. Eg: USD, AUD, EUR, GBP etc
+paymentGateway | An array of Payment Gateways or providers to be used. 
+databaseConnectionString | The MongoDB database connection string
+theme | The name of the Theme to be used
+trackStock | Whether your cart will track stock levels
+orderHook | On the completion of a order, expressCart will POST the data to the configured URL
+availableLanguages | Language to use. Eg: `en` or `it`
+defaultLocale | The default language/locale to fall back to for translations
+maxQuantity | The maximum quantity of any product which can be added to the cart.
+twitterHandle | The Twitter @ handle used in SEO
+facebookAppId | The Facebook App ID used in SEO
+productOrderBy | The field in which the products are ordered by. Eg: Product title etc
+productOrder | The sort order of products. Eg: `ascending` or `descending`
+modules | The modules configured and enabled. Check `settings.json` for example.
+showRelatedProducts | Shows related products when viewing a product for cross selling
+showHomepageVariants | Whether to show the product variants (eg: size etc) in a dropdown on the homepage when displaying products.
 
