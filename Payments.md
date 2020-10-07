@@ -1,3 +1,5 @@
+`expressCart` has the ability to combine multiple payment methods at checkout. For instance, you may want to provide credit card payments using [Stripe](https://stripe.com/) but also add Bitcoin with [Blockonomics](https://www.blockonomics.co/), [PayPal](http://paypal.com/) and Buy Now Pay later with [Zip](https://zip.co/).
+
 Payment providers included:
 - [Stripe](https://stripe.com/)
 - [PayPal](http://paypal.com/)
