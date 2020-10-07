@@ -1,3 +1,13 @@
+Payment providers included:
+- [Stripe](https://stripe.com/)
+- [PayPal](http://paypal.com/)
+- [Blockonomics](https://www.blockonomics.co/)
+- [Authorize.net](https://www.authorize.net/)
+- [Adyen](https://www.adyen.com/)
+- [PayWay](https://www.payway.com.au/)
+- [Zip](https://zip.co/)
+- Instore
+
 #### Paypal (Payments)
 
 The Paypal config file is located: `/config/payment/config/paypal.json`. A example Paypal settings file is provided:
