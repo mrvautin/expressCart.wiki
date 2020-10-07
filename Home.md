@@ -6,9 +6,10 @@
 - Basic domestic/international shipping
 - Product reviews
 - Range of payment gateway integrations + Instore pickup/payment
-- Theme friendly
-- Configurable
-- Extendable with modules
+- Static pages
+- Custom menu
+- Discount codes
+- [More](https://github.com/mrvautin/expressCart/wiki/features)
 
 ### Technical
 - Written in [Node.js](https://nodejs.org/)
