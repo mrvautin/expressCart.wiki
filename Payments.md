@@ -1,4 +1,4 @@
-##### Paypal (Payments)
+#### Paypal (Payments)
 
 The Paypal config file is located: `/config/payment/config/paypal.json`. A example Paypal settings file is provided:
 
@@ -14,7 +14,7 @@ The Paypal config file is located: `/config/payment/config/paypal.json`. A examp
 ```
 Note: The `client_id` and `client_secret` is obtained from your Paypal account.
 
-##### Stripe (Payments)
+#### Stripe (Payments)
 
 The Stripe config file is located: `/config/payment/config/stripe.json`. A example Stripe settings file is provided:
 
@@ -32,7 +32,7 @@ The Stripe config file is located: `/config/payment/config/stripe.json`. A examp
 
 Note: The `secretKey`, `publicKey` and `stripeWebhookSecret` is obtained from your Stripe account dashboard.
 
-##### Blockonomics (Bitcoin Payments)
+#### Blockonomics (Bitcoin Payments)
 
 You have to configure the `HTTP Callback URL` parameter into Blockonomics -> Merchants -> Settings:
 http://CartURL/blockonomics/checkout_return where [**CartURL**](#cart-url) is the address of your server
@@ -50,7 +50,7 @@ The Blockonomics config file is located: `/config/payment/config/blockonomics.js
 ```
 Note: The `apiKey` is obtained from your Blockonomics account.
 
-##### Authorize.net (Payments)
+#### Authorize.net (Payments)
 
 The Authorize.net config file is located: `/config/payment/config/authorizenet.json`. A example Authorize.net settings file is provided:
 
@@ -66,7 +66,7 @@ The Authorize.net config file is located: `/config/payment/config/authorizenet.j
 
 Note: The credentials are obtained from your Authorize.net account dashboard.
 
-##### Adyen (Payments)
+#### Adyen (Payments)
 
 The Adyen config file is located: `/config/payment/config/adyen.json`. A example Adyen settings file is provided:
 
@@ -84,7 +84,7 @@ The Adyen config file is located: `/config/payment/config/adyen.json`. A example
 
 Note: The `publicKey`, `apiKey` and `merchantAccount` is obtained from your Adyen account dashboard.
 
-##### Westpac PayWay (Payments)
+#### Westpac PayWay (Payments)
 
 The PayWay config file is located: `/config/payment/config/payway.json`. A example PayWay settings file is provided:
 
@@ -99,7 +99,7 @@ The PayWay config file is located: `/config/payment/config/payway.json`. A examp
 
 Note: The `apiKey`, `publishableApiKey` and `merchantId` is obtained from your PayWay account dashboard.
 
-##### Zip (Payments)
+#### Zip (Payments)
 
 The Zip config file is located: `/config/payment/config/zip.json`. A example Zip settings file is provided:
 
@@ -118,7 +118,7 @@ The Zip config file is located: `/config/payment/config/zip.json`. A example Zip
 
 Note: The `privateKey` is obtained from your account dashboard.
 
-##### Instore (Payments)
+#### Instore (Payments)
 
 The Instore config file is located: `/config/payment/config/instore.json`. A example Instore settings file is provided:
 
