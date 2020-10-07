@@ -20,3 +20,16 @@ production:
 The app will read in the `NODE_ENV` and switch and override any valid settings. Eg: `databaseConnectionString` set in the `env.yaml` file will override anything in `settings.json` file.
 
 This can also be used for payment modules too. Any settings in the `env.yaml` file will override the `/config/payment/config/<gateway>.json` file.
+
+### Configuration
+Property | Description
+--- | ---
+cartTitle | Test1
+cartDescription | Test1
+cartDescription | Test1
+cartDescription | Test1
+cartDescription | Test1
+cartDescription | Test1
+cartDescription | Test1
+cartDescription | Test1
+cartDescription | Test1
