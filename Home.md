@@ -2,6 +2,14 @@
 
 `expressCart` is a fully functional shopping cart built in Node.js (Express, MongoDB) with built in popular payment providers.
 
-- [Demo](https://github.com/mrvautin/expressCart/wiki/demo)
-- [Installation](https://github.com/mrvautin/expressCart/wiki/installation)
-- [Payments](https://github.com/mrvautin/expressCart/wiki/payments)
+Homepage:
+![Homepage](https://mrvautin.com/content/images/2020/01/expressCart-homepage.png)
+
+Admin manage settings:
+![Admin manage settings](https://mrvautin.com/content/images/2020/03/expressCart-admin-settings.png)
+
+Popout cart:
+![Popout cart](https://mrvautin.com/content/images/2020/01/expressCart-popout-cart.png)
+
+Dashboard:
+![Dashboard](https://mrvautin.com/content/images/2020/03/expressCart-admin-dashboard.png)
