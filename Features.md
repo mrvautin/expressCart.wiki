@@ -5,6 +5,7 @@
 - [Static pages](#static-pages)
 - [Discount codes](#discount-codes)
 - [Google data](#google-data)
+- [Themes](#themes)
 
 ### Sample/Test data
 
@@ -69,3 +70,9 @@ You can setup Google to read this data [here](https://merchants.google.com/)
 3. Set A name and `Scheduled fetch`
 4. Set the url to `https://mydomain.com/googleproducts.xml` 
 5. Complete
+
+### Themes
+
+Themes are a set of handlebars views and a stylesheet file. See `Cloth` theme as example.
+
+Themes are loaded from `/views/themes/`.
